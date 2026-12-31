@@ -28,21 +28,6 @@ This repository showcases my analytical projects, business intelligence solution
 
 My focus is on converting complex datasets into meaningful insights that support business decisions through data analytics, visualization, and advanced DAX calculations.
 
----
-
-# 🏆 My Top 3 Analytics Projects
-
-These projects represent my selected portfolio highlights.
-
-| Rank | Project | Category | Recognition |
-|---|---|---|---|
-| 🥇 01 | UK Real Estate Analytics | Business Intelligence | ⭐ TOP PERFORMER |
-| 🥈 02 | Amazon Sales Analytics | E-Commerce Analytics | Featured Project |
-| 🥉 03 | Flipkart Sales Analytics | Retail Analytics | Featured Project |
-
-> Note: The Top Performer designation is my portfolio selection, not an externally verified competition award.
-
----
 
 # 🥇 TOP PERFORMER PROJECT
 
