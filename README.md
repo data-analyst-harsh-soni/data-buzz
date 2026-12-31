@@ -1,9 +1,9 @@
 
 # 📊 DataBuzz | UK Real Estate Analytics
 
-<p align="center">
+#<p align="center">
   <img src="Certificate.png" width="180" alt="DataBuzz Certificate"/>
-</p>
+#</p>
 
 <h1 align="center">UK Real Estate Buyer & Realtor Analytics</h1>
 
@@ -30,19 +30,7 @@ My focus is on converting complex datasets into meaningful insights that support
 
 ---
 
-# 🏆 My Top 3 Analytics Projects
 
-These projects represent my selected portfolio highlights.
-
-| Rank | Project | Category | Recognition |
-|---|---|---|---|
-| 🥇 01 | UK Real Estate Analytics | Business Intelligence | ⭐ TOP PERFORMER |
-| 🥈 02 | Amazon Sales Analytics | E-Commerce Analytics | Featured Project |
-| 🥉 03 | Flipkart Sales Analytics | Retail Analytics | Featured Project |
-
-> Note: The Top Performer designation is my portfolio selection, not an externally verified competition award.
-
----
 
 # 🥇 TOP PERFORMER PROJECT
 
