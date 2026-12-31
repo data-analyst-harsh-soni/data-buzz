@@ -2,7 +2,7 @@
 # 📊 DataBuzz | UK Real Estate Analytics
 
 <p align="center">
-  #<img src="Certificate.png" width="180" alt="DataBuzz Certificate"/>
+  <img src="Certificate.png" width="250" alt="DataBuzz Certificate"/>
 </p>
 
 <h1 align="center">UK Real Estate Buyer & Realtor Analytics</h1>
